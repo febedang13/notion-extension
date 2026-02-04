@@ -15,15 +15,15 @@
     </div>
     <div class="property">
         <span class="property-name">Title (Romaji)</span>
-        <input type="text" id="romaji" placeholder="Title (Romaji)" />
-    </div>
-    <div class="subgenre">
-        <span class="property-name" style="margin-bottom: 0.25em;">Subgenre</span>
-        <div id="sgenre-container"></div>
+        <input type="text" id="title-jp" placeholder="Title (Romaji)" />
     </div>
     <div class="property">
         <span class="property-name">Episodes</span>
-        <input type="text" id="episode" placeholder="# episodes" />
+        <input type="text" id="episodes" placeholder="# episodes" />
+    </div>
+    <div class="genre">
+        <span class="property-name" style="margin-bottom: 0.25em;">Genre</span>
+        <div id="genre-container"></div>
     </div>
     <div class="property">
         <span class="property-name">Release Date</span>
@@ -31,13 +31,11 @@
     </div>
     <div class="property">
         <span class="property-name">Lead Cast</span>
-        <select id="score">
-            <option id="aKAT" value="5">&#11088&#11088&#11088&#11088&#11088</option>
-            <option id="B<h:" value="4">&#11088&#11088&#11088&#11088</option>
-            <option id=";}:`" value="3">&#11088&#11088&#11088</option>
-            <option id="L=K<" value="2">&#11088&#11088</option>
-            <option id="{uox" value="1">&#11088</option>
-        </select>
+        <input type="text" id="cast" placeholder="Lead Cast" />
+    </div>
+    <div class="property">
+        <span class="property-name">Watched</span>
+        <input type="text" id="watched" placeholder="# watched" />
     </div>
     <button id="notion-add" class="notion-add">Add to Notion</button>
     <div style="clear: both;"></div>

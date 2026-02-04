@@ -1,15 +1,5 @@
 async function saveToNotion(bodyData, notionKey) {
 
-    // const response = await notion.databases.query({
-    //     database_id: databaseId,
-    //     filter: {
-    //         property: "Author(s)",
-    //         multi_select: {
-    //             contains: "Liane Moriarty"
-    //         }
-    //     }
-    // });
-
     const response = await fetch(`https://api.notion.com/v1/pages`, {
         method: "POST",
         headers: {
@@ -36,4 +26,4 @@ async function saveToNotion(bodyData, notionKey) {
     }
 }
 
-export default saveToNotion;
+export { saveToNotion };
